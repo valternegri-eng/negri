@@ -1,1 +1,36 @@
-# negri
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Blog</title>
+        <style>
+            header{
+                background-color:#183C63 ;
+                color: #FFFFFF ;               
+                text-align: center
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 16px;
+            }
+            main {
+                background-color: #FFFFFF;
+                color: #183C63;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 16px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>meu blog tech</h1> 
+            <P>vou compartilhar conhecimentos sobre tecnologia e programação</p>
+        </header> 
+        <main>
+            <h2>Meu primeiro post</h2>    
+            <p>Por: Valter Negri</p>
+            <p>boas-vindas ao meu novo blog! Aqui vou cmpartlhar dicas de programação e curiosidades da area de tecnologia.</p>
+        </main>
+    </body>
+</html>
